@@ -1,0 +1,54 @@
+{
+  "$comment": "YoRHa effort presets for OpenCode V2. Merge `variants` into your model entry and select a preset with the `model` suffix (e.g. `strata/qwen4-35b-a3b-ud-q8_k_xl#combat-mode`). The lore names are only variant ids — the engine still receives the real reasoning effort in `settings` / `body`, so agents, commands and --model can force them exactly as before.",
+  "model": "strata/qwen4-35b-a3b-ud-q8_k_xl#berserk",
+  "variants": [
+    {
+      "id": "sealed",
+      "body": {
+        "reasoning_effort": "none"
+      }
+    },
+    {
+      "id": "salvage",
+      "body": {
+        "reasoning_budget_tokens": 4096
+      }
+    },
+    {
+      "id": "pod-support",
+      "settings": {
+        "reasoningEffort": "low"
+      },
+      "body": {
+        "reasoning_budget_tokens": 8192
+      }
+    },
+    {
+      "id": "combat-mode",
+      "settings": {
+        "reasoningEffort": "medium"
+      },
+      "body": {
+        "reasoning_budget_tokens": 10240
+      }
+    },
+    {
+      "id": "glory-to-mankind",
+      "settings": {
+        "reasoningEffort": "high"
+      },
+      "body": {
+        "reasoning_budget_tokens": 12288
+      }
+    },
+    {
+      "id": "berserk",
+      "settings": {
+        "reasoningEffort": "xhigh"
+      },
+      "body": {
+        "reasoning_budget_tokens": 12288
+      }
+    }
+  ]
+}
